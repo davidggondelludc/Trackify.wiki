@@ -47,4 +47,17 @@ Recomienda playlists de Spotify relacionadas con la imagen seleccionada.
 <img src=https://user-images.githubusercontent.com/79662531/154810989-aa0db7e1-2964-4c6d-8aab-5822d21ac961.jpeg width="241.8" height="480">
 
 
+***
+* [MagicPlaylist](https://github.com/loverajoel/magicplaylist): Crea una playlist en base a una canción dada según el artista y sus canciones más populares permitiendo editar la playlist final antes de guardarla como pública o privada en Spotify.
+
+![Workout](https://user-images.githubusercontent.com/79662531/155013505-08043846-98ae-4c0e-92b1-7c53c4fbc967.jpeg)
+
+
+***
+
+## Aplicaciones de rutas con música
+
+Las aplicaciones existentes sólo ofrecen la opción de ejecutar el reproductor de música sin ningún tipo de asociación con una ruta o cualquier otras características similares.
+
+
 
