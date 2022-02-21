@@ -1,6 +1,7 @@
 # Arquitectura de Comunicaciones
 
-![Trackify](https://user-images.githubusercontent.com/79662531/154808613-3dd5e4b7-7353-4c8d-b239-1e09ebfc2340.svg)
+
+![Trackify](https://user-images.githubusercontent.com/79662531/155009519-218a2821-32ce-4019-9e8b-b5515f8216f3.svg)
 
 
 
