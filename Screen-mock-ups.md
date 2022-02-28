@@ -1,10 +1,15 @@
-
-![1 1-Eula](https://user-images.githubusercontent.com/79662531/155988344-feeb8e5f-3a57-44c0-8644-1918ac691772.png)
-![2 1-Main-Landing](https://user-images.githubusercontent.com/79662531/155988373-08be3571-be51-49b3-becd-cc1ec05a84a6.png)
-![2 2-Main-Sign Up](https://user-images.githubusercontent.com/79662531/155988375-1df70d1c-4984-4931-905e-59372c65a172.png)
-![2 3-Main-Sign In](https://user-images.githubusercontent.com/79662531/155988377-3ae8a488-3162-46f7-81d1-8b1b63782cd4.png)
-![2 4-Main-Playlists](https://user-images.githubusercontent.com/79662531/155988380-746f3c4e-a19f-402a-afaf-e4fad8f80f0f.png)
-![2 5-Main-Create Playlists](https://user-images.githubusercontent.com/79662531/155988367-3d58e889-5eb4-4369-bd37-de2a30b78468.png)
-![2 6-Main-Routes](https://user-images.githubusercontent.com/79662531/155988369-1c144a9e-4ece-4377-8a0a-40d697029ecd.png)
+![1 1-Eula](https://user-images.githubusercontent.com/79662531/156037357-b63c4a8a-b722-41eb-8326-3457d74a372c.png)
+![2 1-Main-Landing](https://user-images.githubusercontent.com/79662531/156037360-23ee8012-deb6-480e-8700-ec1591ed6c3d.png)
+![2 2-Main-Sign Up](https://user-images.githubusercontent.com/79662531/156037362-05cd5b2a-685d-4d26-bf3b-3e7036a2b752.png)
+![2 3-Main-Sign In](https://user-images.githubusercontent.com/79662531/156037364-9c9fe4f2-51af-4db9-bbb7-86409ac2abbe.png)
+![2 4-Main-Playlists](https://user-images.githubusercontent.com/79662531/156037366-e0130594-c48d-4098-8a50-e26be5792cc0.png)
+![2 5-Main-Songs](https://user-images.githubusercontent.com/79662531/156037377-f1023ffe-99b2-4e0b-85ef-60145d6740ab.png)
+![2 6-Main-Create Playlists](https://user-images.githubusercontent.com/79662531/156037336-4a902f5d-3673-4c04-83fe-a50ad677c62c.png)
+![2 7-Main-Routes](https://user-images.githubusercontent.com/79662531/156037339-4cfb9123-22fe-4a30-b93c-cabf5796432a.png)
+![2 8-Main-AddRoute](https://user-images.githubusercontent.com/79662531/156037341-c9c24cc9-2511-4250-8b43-1cb88aa65e23.png)
+![2 9-Main-User](https://user-images.githubusercontent.com/79662531/156037343-06865dd6-1053-4fe7-8db2-8856beedb837.png)
+![2 10-Main-Following](https://user-images.githubusercontent.com/79662531/156037347-b79c54b5-d1a6-406f-aeb9-0331fab4814c.png)
+![2 11-Main-Follower](https://user-images.githubusercontent.com/79662531/156037354-52759e35-adad-489c-ac38-48ce1db83b68.png)
+![2 12-Main-Profile](https://user-images.githubusercontent.com/79662531/156037355-0b17da54-d332-45b7-ade4-16aee83b5bc2.png)
 
 
