@@ -1,68 +1,69 @@
 1. Accept Licenses and Agreements.
 
-![1 1-Eula](https://user-images.githubusercontent.com/79662531/156037357-b63c4a8a-b722-41eb-8326-3457d74a372c.png)
+![2 1-Eula](https://user-images.githubusercontent.com/79662531/156573812-e60d49bc-67dc-4a4a-a63f-e27904417695.png)
 
 ***
 
-2. Landing page (with some instructions).
+2. Landing page (with some instructions) and Spotify Sign Up.
 
-![2 1-Main-Landing](https://user-images.githubusercontent.com/79662531/156037360-23ee8012-deb6-480e-8700-ec1591ed6c3d.png)
-
-***
-
-3. Move to Sign Up or to Sign In page.
-
-![2 2-Main-Sign Up](https://user-images.githubusercontent.com/79662531/156037362-05cd5b2a-685d-4d26-bf3b-3e7036a2b752.png) 
-![2 3-Main-Sign In](https://user-images.githubusercontent.com/79662531/156037364-9c9fe4f2-51af-4db9-bbb7-86409ac2abbe.png)
+![2 2-Main-Landing](https://user-images.githubusercontent.com/79662531/156573860-a36806e0-b552-404d-827a-f1156a7bf2f7.png) 
+![2 3-Main-Spotify terms](https://user-images.githubusercontent.com/79662531/156573938-4df31bb8-a66e-4c67-a848-b572380839e6.png)
 
 ***
 
-4. Landing on playlists tab.
+3. Landing on playlists tab.
 
-![2 4-Main-Playlists](https://user-images.githubusercontent.com/79662531/156037366-e0130594-c48d-4098-8a50-e26be5792cc0.png)
-
-***
-
-5. Check content of a playlist.
-
-![2 5-Main-Songs](https://user-images.githubusercontent.com/79662531/156037377-f1023ffe-99b2-4e0b-85ef-60145d6740ab.png)
+![2 4-Main-Playlists](https://user-images.githubusercontent.com/79662531/156574006-ddd6d6e0-8946-4898-acca-a50720b63589.png)
 
 ***
 
-6. From step 4 we can move to create a playlist.
+4. Check content of a private playlist and a public playlist.
 
-![2 6-Main-Create Playlists](https://user-images.githubusercontent.com/79662531/156037336-4a902f5d-3673-4c04-83fe-a50ad677c62c.png)
+![2 5-Main-Songs private playlist](https://user-images.githubusercontent.com/79662531/156574085-bbbd4657-faa9-463a-8fc4-f2228b50cf01.png) ![2 6-Main-Songs public playlist](https://user-images.githubusercontent.com/79662531/156574109-68e336e0-1593-413c-b890-456c86e1d04b.png)
 
-***
-
-7. Checking playlists on your current position (map tab).
-
-![2 7-Main-Routes](https://user-images.githubusercontent.com/79662531/156037339-4cfb9123-22fe-4a30-b93c-cabf5796432a.png)
 
 ***
 
-8. Sharing a playlist on a route.
+5. From step 3 we can move to create a playlist.
 
-![2 8-Main-AddRoute](https://user-images.githubusercontent.com/79662531/156037341-c9c24cc9-2511-4250-8b43-1cb88aa65e23.png)
+![2 7-Main-Create Playlists](https://user-images.githubusercontent.com/79662531/156574239-10cc2e04-4f2e-44b1-bc09-f3ebd2d120ac.png)
+
+***
+
+6. Checking playlists on your current position (map tab).
+
+![2 8-Main-Routes](https://user-images.githubusercontent.com/79662531/156574289-f675f3ec-6e61-457b-ae43-a2d4b5e3d5dc.png)
+
+***
+
+7. Sharing a playlist on a route.
+
+![2 10-Main-AddRoute](https://user-images.githubusercontent.com/79662531/156574337-c1ef3acd-2a42-4bee-8677-a641eb507477.png)
+
+***
+
+8. Check content of a proposed playlist.
+
+![2 9-Main-Playlist friend](https://user-images.githubusercontent.com/79662531/156574446-e8a31d6e-cf24-4d7c-9474-eadee01002f6.png)
 
 ***
 
 9. User shared playlists and followed users (user tab).
 
-![2 9-Main-User](https://user-images.githubusercontent.com/79662531/156037343-06865dd6-1053-4fe7-8db2-8856beedb837.png) 
-![2 10-Main-Following](https://user-images.githubusercontent.com/79662531/156037347-b79c54b5-d1a6-406f-aeb9-0331fab4814c.png)
+![2 11-Main-User](https://user-images.githubusercontent.com/79662531/156574526-ee573202-dea5-4ab8-a7d2-4f1df1112a51.png) 
+![2 12-Main-Following](https://user-images.githubusercontent.com/79662531/156574536-e906a80b-d3eb-46f9-909b-4ee9b5acbdf8.png)
 
 ***
 
 10. Checking playlists from a followed user.
 
-![2 11-Main-Follower](https://user-images.githubusercontent.com/79662531/156037354-52759e35-adad-489c-ac38-48ce1db83b68.png)
+![2 14-Main-Follower](https://user-images.githubusercontent.com/79662531/156574613-340d99c3-d9f9-4070-8dc2-a0f4809f4dfb.png)
 
 ***
 
-11. From step 9 we can access through the tools button to user profile.
+11. Sign Off, share your QR code or check terms and conditions.
 
-![2 12-Main-Profile](https://user-images.githubusercontent.com/79662531/156037355-0b17da54-d332-45b7-ade4-16aee83b5bc2.png)
+![2 13-Main-Options](https://user-images.githubusercontent.com/79662531/156574754-23fd3f73-6abb-4207-8191-16819383d87a.png)
 
 ***
 ***
