@@ -1,6 +1,10 @@
-3. Landing on playlists tab. & 4. Check content of a private playlist and a public playlist.
+3. Landing on playlists tab.
 
-![image](https://user-images.githubusercontent.com/79662531/162176314-24803cab-d46c-42dc-b569-5e8710d4f5e7.png)
+***
+
+4. Check content of a private playlist and a public playlist. & 8. Check content of a proposed playlist.
+
+![image](https://user-images.githubusercontent.com/79662531/162180786-57bb6959-b748-47dc-8c0e-78d9a075bf61.png)
 
 ***
 
@@ -19,13 +23,6 @@
 ***
 
 7. Sharing a playlist on a route.
-
-
-***
-
-8. Check content of a proposed playlist.
-
-
 
 ***
 
