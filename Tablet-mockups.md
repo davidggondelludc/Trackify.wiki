@@ -1,10 +1,4 @@
-3. Landing on playlists tab.
-
-
-
-***
-
-4. Check content of a private playlist and a public playlist.
+3. Landing on playlists tab. & 4. Check content of a private playlist and a public playlist.
 
 ![image](https://user-images.githubusercontent.com/79662531/162176314-24803cab-d46c-42dc-b569-5e8710d4f5e7.png)
 
