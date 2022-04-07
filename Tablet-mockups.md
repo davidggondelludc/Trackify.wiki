@@ -1,5 +1,7 @@
 3. Landing on playlists tab.
 
+![image](https://user-images.githubusercontent.com/79662531/162183132-1e082b0b-bd8a-459d-9dd9-c9a326c2862a.png)
+
 ***
 
 4. Check content of a private playlist and a public playlist. & 8. Check content of a proposed playlist.
