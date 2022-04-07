@@ -13,6 +13,8 @@
 
 5. From step 3 we can move to create a playlist.
 
+![image](https://user-images.githubusercontent.com/79662531/162171997-d0ba893d-fd2b-4bd4-90df-28ca30be8cdd.png) 
+![image](https://user-images.githubusercontent.com/79662531/162172197-cf8e85f6-8f1b-4c74-a483-93ab2c20aaf1.png)
 
 
 ***
