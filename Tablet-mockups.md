@@ -35,10 +35,6 @@
 ![image](https://user-images.githubusercontent.com/79662531/162182235-3f7a2ae8-18e6-42e4-af02-00577656404d.png)
 
 ***
-
-10. Checking playlists from a followed user.
-
-***
 ***
 
 
