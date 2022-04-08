@@ -1,11 +1,3 @@
-2. Landing page (with some instructions) and Spotify Sign Up.
-
-Corrutina -> Petición para la autentificación.
-
-![2 2-Main-Landing](https://user-images.githubusercontent.com/79662531/156573860-a36806e0-b552-404d-827a-f1156a7bf2f7.png) 
-![2 3-Main-Spotify terms](https://user-images.githubusercontent.com/79662531/156573938-4df31bb8-a66e-4c67-a848-b572380839e6.png)
-
-***
 
 3. Landing on playlists tab.
 
@@ -67,9 +59,5 @@ Corrutina -> Recuperar los usuarios seguidos.
 Corrutina -> Recuperar las playlists compartidas por un usuario.
 
 ![2 14-Main-Follower](https://user-images.githubusercontent.com/79662531/156574613-340d99c3-d9f9-4070-8dc2-a0f4809f4dfb.png)
-
-***
-
-* Todas aquellas pantallas con un mapa necesitan una corrutina para cargarlo.
 
 ***
