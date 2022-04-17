@@ -21,8 +21,6 @@ Corrutina -> Recuperar contenido de una playlist
 
 Corrutina -> Búsqueda de canciones
 
-Corrutina -> Creación de la playlist contra la API de Spotify
-
 ![2 7-Main-Create Playlists](https://user-images.githubusercontent.com/79662531/156574239-10cc2e04-4f2e-44b1-bc09-f3ebd2d120ac.png)
 
 ***
