@@ -5,6 +5,8 @@
 
 * [Elementos comunes](https://github.com/davidggondelludc/Trackify/wiki/Overview-Elementos-Generales)
 * [Playlists](https://github.com/davidggondelludc/Trackify/wiki/Overview-Playlists)
+* Rutas
+* Usuario
 
 ### Diseños
 * [Screen mockups](https://github.com/davidggondelludc/Trackify/wiki/2.-Screen-mockups)
@@ -19,6 +21,7 @@
 * [Almacenamiento](https://github.com/davidggondelludc/Trackify/wiki/8.-Almacenamiento)
 * [Usabilidad y UX](https://github.com/davidggondelludc/Trackify/wiki/9.-Usabilidad-y-UX)
 * [Sensórica y multimedia](https://github.com/davidggondelludc/Trackify/wiki/Sens%C3%B3rica-y-multimedia)
+* Base de datos
 
 
 # Modelo de trabajo
