@@ -3,6 +3,9 @@
 
 ### Overview
 
+* [Elementos comunes](https://github.com/davidggondelludc/Trackify/wiki/Overview-Elementos-Generales)
+* [Playlists](https://github.com/davidggondelludc/Trackify/wiki/Overview-Playlists)
+
 ### Diseños
 * [Screen mockups](https://github.com/davidggondelludc/Trackify/wiki/2.-Screen-mockups)
 * [Preliminary UI](https://github.com/davidggondelludc/Trackify/wiki/3.-Preliminary-UI)
