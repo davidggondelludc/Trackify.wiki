@@ -1,6 +1,6 @@
 * Pantalla principal con las playlists del usuario
 
-![landing con playlists](https://user-images.githubusercontent.com/79662531/171896748-3991e424-d0af-432e-b72e-08498a2690ba.jpeg)
+<img src="https://user-images.githubusercontent.com/79662531/171896748-3991e424-d0af-432e-b72e-08498a2690ba.jpeg width="280"/>
 
 * Creación de una nueva playlists
 
