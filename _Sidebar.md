@@ -1,14 +1,14 @@
 
 # La aplicación
 
-## Overview
+### Overview
 
-## Diseños
+### Diseños
 * [Screen mockups](https://github.com/davidggondelludc/Trackify/wiki/2.-Screen-mockups)
 * [Preliminary UI](https://github.com/davidggondelludc/Trackify/wiki/3.-Preliminary-UI)
 * [Tablet mockups](https://github.com/davidggondelludc/Trackify/wiki/5.-Tablet-mockups)
 
-## El interior
+### El interior
 * [Arquitectura y estado del arte](https://github.com/davidggondelludc/Trackify/wiki/1.-Arquitectura-de-comunicaciones-y-estado-del-arte)
 * [División teórica en componentes](https://github.com/davidggondelludc/Trackify/wiki/4.-Divisi%C3%B3n-te%C3%B3rica-en-componentes)
 * [Tareas en segundo plano](https://github.com/davidggondelludc/Trackify/wiki/6.-Tareas-en-segundo-plano)
