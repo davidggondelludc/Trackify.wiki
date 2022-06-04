@@ -26,3 +26,4 @@
 
 
 # Modelo de trabajo
+* [Modelo de trabajo](https://github.com/davidggondelludc/Trackify/wiki/Modelo-de-trabajo)
