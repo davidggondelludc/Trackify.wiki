@@ -7,6 +7,7 @@
 * [Playlists](https://github.com/davidggondelludc/Trackify/wiki/Overview-Playlists)
 * Rutas
 * Usuario
+* Tablet
 
 ### Diseños
 * [Screen mockups](https://github.com/davidggondelludc/Trackify/wiki/2.-Screen-mockups)
