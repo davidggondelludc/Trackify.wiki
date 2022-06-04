@@ -1,0 +1,1 @@
+Seleccionamos Firebase para guardar información sobre el usuario y las rutas. Se trata de una base de datos NoSQL con el siguiente esquema:
