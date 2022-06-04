@@ -1,5 +1,7 @@
 # Pantalla de carga
 
+Para las cargas más pesadas se introduce una pantalla de "espera" que indica al usuario que su acción se está realizando.
+
 <img src="https://user-images.githubusercontent.com/79662531/171901456-08142280-1fa2-44e4-80f9-abf19b5769a9.jpeg" width="280"/>
 
 # Diálogo de alerta de pérdida de conexión a internet
