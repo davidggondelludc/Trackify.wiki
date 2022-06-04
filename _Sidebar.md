@@ -21,7 +21,7 @@
 * [Almacenamiento](https://github.com/davidggondelludc/Trackify/wiki/8.-Almacenamiento)
 * [Usabilidad y UX](https://github.com/davidggondelludc/Trackify/wiki/9.-Usabilidad-y-UX)
 * [Sensórica y multimedia](https://github.com/davidggondelludc/Trackify/wiki/Sens%C3%B3rica-y-multimedia)
-* Base de datos
+* [Base de datos](https://github.com/davidggondelludc/Trackify/wiki/Base-de-datos)
 
 
 # Modelo de trabajo
