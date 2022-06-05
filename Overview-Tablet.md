@@ -21,4 +21,11 @@
 
 <img src="https://user-images.githubusercontent.com/79662531/172070367-6539c459-82c2-43ee-8fb7-1fa01958ed28.PNG" width="820"/>
 
+### Rutas en la localización del usuario
+
+<img src="https://user-images.githubusercontent.com/79662531/172070484-23b7ce6a-13b1-40ee-8d7f-f741420069f7.jpg" width="820"/>
+
+### Creación de una ruta
+
+<img src="https://user-images.githubusercontent.com/79662531/172070538-b458376f-7105-4f9b-9dcb-df416d879949.jpg" width="820"/>
 
