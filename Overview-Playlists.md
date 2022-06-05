@@ -32,7 +32,7 @@ Clicando en una playlist se pueden ver sus canciones.
 
 # Canciones de una playlist
 
-Si seleccionamos una canción, se puede escuchar una previsualización. Con el botón de _Plan on spotify_ podemos acceder directamente a la playlist en Spotify. Para que sea más cómodo comprobar las canciones de una playlist, se pueden ordenar por título, artista, duración, añadidas recientemente o por el orden propio.
+Si seleccionamos una canción, se puede escuchar una previsualización. Con el botón de _Play on spotify_ podemos acceder directamente a la playlist en Spotify. Para que sea más cómodo comprobar las canciones de una playlist, se pueden ordenar por título, artista, duración, añadidas recientemente o por el orden propio.
 
 <img src="https://user-images.githubusercontent.com/79662531/171900274-bc987e8e-27c7-445b-9fe8-810146c94832.jpeg" width="280"/>
 
