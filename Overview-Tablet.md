@@ -10,12 +10,11 @@
 
 ### Creación de una playlist
 
-<img src="https://user-images.githubusercontent.com/79662531/172070156-72a2ed99-e840-4125-9966-c0e54ca811bb.PNG" width="820"/>
-
+<img src="https://user-images.githubusercontent.com/79662531/172070658-6eaa034d-06d1-48bf-b088-f93a8c7a302a.png" width="820"/>
 
 ### Búsqueda de canciones
 
-<img src="https://user-images.githubusercontent.com/79662531/172070164-e0e9f873-7731-4701-8636-142bac84afa4.PNG" width="820"/>
+<img src="https://user-images.githubusercontent.com/79662531/172070621-f8e99b5a-4966-4be7-9653-bb14aa9ed532.png" width="820"/>
 
 ### Perfil del usuario
 
