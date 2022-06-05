@@ -7,7 +7,7 @@
 * [Playlists](https://github.com/davidggondelludc/Trackify/wiki/Overview-Playlists)
 * [Rutas](https://github.com/davidggondelludc/Trackify/wiki/Overview-Rutas)
 * [Usuario](https://github.com/davidggondelludc/Trackify/wiki/Overview-Usuario)
-* Tablet
+* [Tablet](https://github.com/davidggondelludc/Trackify/wiki/Overview-Tablet)
 
 ## Entregas parciales
 
