@@ -6,7 +6,7 @@
 * [Elementos comunes](https://github.com/davidggondelludc/Trackify/wiki/Overview-Elementos-Generales)
 * [Playlists](https://github.com/davidggondelludc/Trackify/wiki/Overview-Playlists)
 * [Rutas](https://github.com/davidggondelludc/Trackify/wiki/Overview-Rutas)
-* Usuario
+* [Usuario](https://github.com/davidggondelludc/Trackify/wiki/Overview-Usuario)
 * Tablet
 
 ## Entregas parciales
