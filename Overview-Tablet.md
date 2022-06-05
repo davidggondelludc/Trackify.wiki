@@ -18,7 +18,7 @@
 
 ### Perfil del usuario
 
-<img src="https://user-images.githubusercontent.com/79662531/172070367-6539c459-82c2-43ee-8fb7-1fa01958ed28.PNG" width="820"/>
+<img src="https://user-images.githubusercontent.com/79662531/172073673-e4d598aa-fe99-43e2-941e-ad4376d6f00a.PNG" width="820"/>
 
 ### Rutas en la localización del usuario
 
